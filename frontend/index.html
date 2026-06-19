@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Pro System</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to bottom, #4a90e2, #00a8cc);
+}
+
+.container {
+    width: 95%;
+    margin: auto;
+}
+
+.header {
+    background: #eee;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.section, .cart {
+    background: #eee;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 10px;
+}
+
+.tag {
+    padding: 4px 8px;
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+}
+.veg { background: green; }
+.nonveg { background: red; }
+
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    background: orange;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.price {
+    color: #d35400;
+    font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Header -->
+<div class="header">🏨 HOTEL PRO SYSTEM</div>
+
+<!-- Momos Section -->
+<div class="section">
+<h2>Momos & Nuggets</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<div class="card-content">
+<h3>Cheese Corn Nuggets</h3>
+<span class="tag veg">Veg</span>
+<p>Crispy nuggets filled with cheese</p>
+<div class="bottom-row">
+<span class="price">₹129</span>
+<button class="btn" onclick="addToCart('Cheese Corn Nuggets',129)">Add</button>
+</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617196037309-6d2a9a38c3c7">
+<div class="card-content">
+<h3>Chicken Nuggets</h3>
+<span class="tag nonveg">Non-veg</span>
+<p>Crispy chicken nuggets</p>
+<div class="bottom-row">
+<span class="price">₹149</span>
+<button class="btn" onclick="addToCart('Chicken Nuggets',149)">Add</button>
+</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
+<div class="card-content">
+<h3>Veg Momos</h3>
+<span class="tag veg">Veg</span>
+<p>Steamed veg dumplings</p>
+<div class="bottom-row">
+<span class="price">₹99</span>
+<button class="btn" onclick="addToCart('Veg Momos',99)">Add</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ✅ Chicken Specialities (ADDED BACK) -->
+<div class="section">
+<h2>Chicken Specialities</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908811826-8c7a3f2f70c4">
+<div class="card-content">
+<h3>Chicken Wings</h3>
+<span class="tag nonveg">Non-veg</span>
+<p>Spicy grilled wings</p>
+<div class="bottom-row">
+<span class="price">₹99</span>
+<button class="btn" onclick="addToCart('Chicken Wings',99)">Add</button>
+</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<div class="card-content">
+<h3>Crispy Chicken</h3>
+<span class="tag nonveg">Non-veg</span>
+<p>Crunchy chicken pieces</p>
+<div class="bottom-row">
+<span class="price">₹179</span>
+<button class="btn" onclick="addToCart('Crispy Chicken',179)">Add</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Sides -->
+<div class="section">
+<h2>Sides & Extras</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707">
+<div class="card-content">
+<h3>French Fries</h3>
+<span class="tag veg">Veg</span>
+<p>Classic crispy fries</p>
+<div class="bottom-row">
+<span class="price">₹99</span>
+<button class="btn" onclick="addToCart('French Fries',99)">Add</button>
+</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d">
+<div class="card-content">
+<h3>Paneer Burger</h3>
+<span class="tag veg">Veg</span>
+<p>Paneer burger</p>
+<div class="bottom-row">
+<span class="price">₹169</span>
+<button class="btn" onclick="addToCart('Paneer Burger',169)">Add</button>
+</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+<div class="card-content">
+<h3>Chicken Burger</h3>
+<span class="tag nonveg">Non-veg</span>
+<p>Juicy chicken burger</p>
+<div class="bottom-row">
+<span class="price">₹189</span>
+<button class="btn" onclick="addToCart('Chicken Burger',189)">Add</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Cart -->
+<div class="cart">
+<h2>🛒 Cart</h2>
+<ul id="cartItems"></ul>
+<h3 id="total">Total: ₹0</h3>
+</div>
+
+</div>
+
+<script>
+let cart = [];
+let total = 0;
+
+function addToCart(name, price) {
+    cart.push({name, price});
+    total += price;
+    updateCart();
+}
+
+function updateCart() {
+    let cartList = document.getElementById("cartItems");
+    cartList.innerHTML = "";
+
+    cart.forEach(item => {
+        let li = document.createElement("li");
+        li.textContent = item.name + " - ₹" + item.price;
+        cartList.appendChild(li);
+    });
+
+    document.getElementById("total").innerText = "Total: ₹" + total;
+}
+</script>
+
+</body>
+</html>
